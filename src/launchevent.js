@@ -14,8 +14,15 @@
  * Leave a field empty ("") to hide that line. Anyone not listed still gets name and email.
  */
 var DIRECTORY = {
+  "marvin.chan@nonantumconsulting.com": { title: "Managing Partner", phone: "" },
+  "kevin.chan@nonantumconsulting.com": { title: "Managing Partner", phone: "617-285-1591" },
+  "brett.rooks@nonantumconsulting.com": { title: "Vice President, Consulting Services", phone: "" },
+  "brandon.stetler@nonantumconsulting.com": { title: "Director, Consulting Services", phone: "" },
+  "brian.roussell@nonantumconsulting.com": { title: "Director, Sales and Business Development", phone: "" },
+  "alejandro.mariscal@nonantumconsulting.com": { title: "Manager, Consulting Services", phone: "" },
+  "daniel.kim@nonantumconsulting.com": { title: "", phone: "" },
+  "jhony.lima@nonantumconsulting.com": { title: "", phone: "" },
   "lucas.vargas@nonantumconsulting.com": { title: "Consultant", phone: "" }
-  // "first.last@nonantumconsulting.com": { title: "Senior Consultant", phone: "+1 000 000 0000" },
 };
 
 /* ===== 2. SETTINGS ===== */
